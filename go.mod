@@ -2,6 +2,10 @@ module github.com/krakend/krakend-ce/v2
 
 go 1.25.3
 
+replace github.com/krakend/krakend-amqp/v2 => github.com/A-Stone-Olguin/krakend-amqp/v2 v2.0.0-20260316152257-695fec67542f
+
+replace github.com/luraproject/lura/v2 => github.com/A-Stone-Olguin/lura/v2 v2.0.0-20260313213219-656ebb56f88e
+
 require (
 	github.com/gin-gonic/gin v1.12.0
 	github.com/go-contrib/uuid v1.2.0
